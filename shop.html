@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Shop - Order Now</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <div class="logo">
+        <img
+          src="./assets/logo image.png"
+          alt="Logo"
+          width="150"
+          height="150"
+        />
+      </div>
+      <div class="brand">
+        <h1 class="brand-name">MAISON SOYE</h1>
+        <p class="slogan">Luxury Without Effort</p>
+      </div>
+      <button class="hamburger" id="hamburger">☰</button>
+    </header>
+
+    <nav>
+      <div class="nav-links" id="nav-links">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="collections.html">Collections</a></li>
+          <li><a href="shop.html">Order</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </nav>
+
+    <div class="shop-container">
+      <h2
+        style="
+          text-align: center;
+          color: #a67c52;
+          font-size: 48px;
+          margin-bottom: 30px;
+          font-family: 'Playfair Display', serif;
+          font-weight: 900;
+        "
+      >
+        Shop & Order
+      </h2>
+
+      <div class="shop-tabs">
+        <button class="shop-tab active" onclick="switchTab('products')">
+          Products
+        </button>
+        <button class="shop-tab" onclick="switchTab('cart')">
+          Cart (<span id="cartCount">0</span>)
+        </button>
+        <button class="shop-tab" onclick="switchTab('orders')">
+          Orders & Tracking
+        </button>
+      </div>
+
+      <!-- Products Tab -->
+      <div id="products" class="tab-content active">
+        <div class="product-grid" id="productsGrid">
+          <!-- Products will be loaded here -->
+        </div>
+      </div>
+
+      <!-- Cart Tab -->
+      <div id="cart" class="tab-content">
+        <div id="cartContent">
+          <p class="empty-message">
+            Your cart is empty. Browse our collections!
+          </p>
+        </div>
+      </div>
+
+      <!-- Orders & Tracking Tab -->
+      <div id="orders" class="tab-content">
+        <div id="ordersContent">
+          <p class="empty-message">No orders yet. Start shopping!</p>
+        </div>
+      </div>
+    </div>
+
+    <footer>
+      <p>&copy; 2025 MAISON SOYE - Discover Your Elegance. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>

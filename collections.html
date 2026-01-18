@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Collections</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <div class="logo">
+        <img
+          src="./assets/logo image.png"
+          alt="Logo"
+          width="150"
+          height="150"
+        />
+      </div>
+      <div class="brand">
+        <h1 class="brand-name">MAISON SOYE</h1>
+        <p class="slogan">Luxury Without Effort</p>
+      </div>
+      <button class="hamburger" id="hamburger">☰</button>
+    </header>
+
+    <nav>
+      <div class="nav-links" id="nav-links">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="collections.html">Collections</a></li>
+          <li><a href="shop.html">Order</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </nav>
+
+    <section id="collection" class="collection">
+      <h2>Our Collections</h2>
+
+      <!-- Filters Section -->
+      <div class="filters-container">
+        <h3>Filter By Collection</h3>
+        <div class="filter-buttons">
+          <button class="filter-btn active" data-filter="all">All</button>
+          <button class="filter-btn" data-filter="floral">
+            Floral Essence
+          </button>
+          <button class="filter-btn" data-filter="woody">
+            Woody Sophistication
+          </button>
+          <button class="filter-btn" data-filter="oriental">
+            Oriental Mystique
+          </button>
+        </div>
+        <div class="price-filter">
+          <label for="priceRange">Max Price: </label>
+          <input
+            type="range"
+            id="priceRange"
+            min="100"
+            max="1500"
+            value="1500"
+            step="50"
+          />
+          <span id="priceValue">$1500</span>
+        </div>
+      </div>
+
+      <!-- Floral Essence Collection -->
+      <div class="collection-group" data-collection="floral">
+        <h3 class="collection-title">Floral Essence</h3>
+        <div class="product-grid">
+          <div class="product-card" data-price="350">
+            <img
+              src="./assets/Velvet Gossamer perf.jpeg"
+              alt="Velvet Gossamer Perfume"
+              class="product-image"
+            />
+            <h3 class="product-name">Velvet Gossamer</h3>
+            <p class="product-description">
+              A captivating blend of floral, sweet vanilla, soft marshmellows
+              and a hint of warm, toasted sugar.
+            </p>
+            <p class="product-price">$350</p>
+            <a href="shop.html" class="cta-button">Shop Now</a>
+          </div>
+
+          <div class="product-card" data-price="250">
+            <img
+              src="./assets/Blush gardenia perf.jpeg"
+              alt="Blush Gardenia Perfume"
+              class="product-image"
+            />
+            <h3 class="product-name">Blush Gardenia</h3>
+            <p class="product-description">
+              A refreshing mix of creamy white flowers and a juicy burst of ripe
+              peach.
+            </p>
+            <p class="product-price">$250</p>
+            <a href="shop.html" class="cta-button">Shop Now</a>
+          </div>
+
+          <div class="product-card" data-price="550">
+            <img
+              src="./assets/lumere rose.jpeg"
+              alt="Lumiere Rose Perfume"
+              class="product-image"
+            />
+            <h3 class="product-name">Lumiere Rose</h3>
+            <p class="product-description">
+              A delicate fusion of freshly cut roses, soft peonies, and a splash
+              of zesty lemon.
+            </p>
+            <p class="product-price">$550</p>
+            <a href="shop.html" class="cta-button">Shop Now</a>
+          </div>
+
+          <div class="product-card" data-price="150">
+            <img
+              src="./assets/Blossom sorbet perf.jpeg"
+              alt="Blossom Sorbet Perfume"
+              class="product-image"
+            />
+            <h3 class="product-name">Blossom Sorbet</h3>
+            <p class="product-description">
+              A sweet and fruity blend of blooming jasmine, tart pink
+              grapefruit, frozen flower petals.
+            </p>
+            <p class="product-price">$150</p>
+            <a href="shop.html" class="cta-button">Shop Now</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Woody Sophistication Collection -->
+      <div class="collection-group" data-collection="woody">
+        <h3 class="collection-title">Woody Sophistication</h3>
+        <div class="product-grid">
+          <div class="product-card" data-price="250">
+            <img
+              src="./assets/Gilded cedar perf.jpeg"
+              alt="Gilded cedar Perfume"
+              class="product-image"
+            />
+            <h3 class="product-name">Gilded Cedar</h3>
+            <p class="product-description">
+              A rich blend of warm cedarwood, smoky vetiver, and a touch of
+              metallic gold.
+            </p>
+            <p class="product-price">$250</p>
+            <a href="shop.html" class="cta-button">Shop Now</a>
+          </div>
+
+          <div class="product-card" data-price="450">
+            <img
+              src="./assets/Amber heritage perf.jpeg"
+              alt="Amber Heritage Perfume"
+              class="product-image"
+            />
+            <h3 class="product-name">Amber Heritage</h3>
+            <p class="product-description">
+              A luxurious combination of rich amber, warm spices, and smooth
+              aged oak.
+            </p>
+            <p class="product-price">$450</p>
+            <a href="shop.html" class="cta-button">Shop Now</a>
+          </div>
+
+          <div class="product-card" data-price="200">
+            <img
+              src="./assets/Royal sandalwood.jpeg"
+              alt="Royal Sandalwood Perfume"
+              class="product-image"
+            />
+            <h3 class="product-name">Royal Sandalwood</h3>
+            <p class="product-description">
+              A majestic blend of creamy sandalwood, exotic spices, and a hint
+              of golden saffron and earthy vetiver.
+            </p>
+            <p class="product-price">$200</p>
+            <a href="shop.html" class="cta-button">Shop Now</a>
+          </div>
+
+          <div class="product-card" data-price="850">
+            <img
+              src="./assets/Golden bark.jpeg"
+              alt="Golden Bark Perfume"
+              class="product-image"
+            />
+            <h3 class="product-name">Golden Bark</h3>
+            <p class="product-description">
+              A sophisticated fusion of rich mahogany, warm amber, and a touch
+              of golden raisin.
+            </p>
+            <p class="product-price">$850</p>
+            <a href="shop.html" class="cta-button">Shop Now</a>
+          </div>
+
+          <div class="product-card" data-price="250">
+            <img
+              src="./assets/velvet oud perf.jpeg"
+              alt="Velvet Oud Perfume"
+              class="product-image"
+            />
+            <h3 class="product-name">Velvet Oud</h3>
+            <p class="product-description">
+              A intoxicating mix of dark smoky wood with a hint of soft
+              expensive spice.
+            </p>
+            <p class="product-price">$250</p>
+            <a href="shop.html" class="cta-button">Shop Now</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Oriental Mystique Collection -->
+      <div class="collection-group" data-collection="oriental">
+        <h3 class="collection-title">Oriental Mystique</h3>
+        <div class="product-grid">
+          <div class="product-card" data-price="1000">
+            <img
+              src="./assets/Orchid noir perf.jpeg"
+              alt="Orchid Noir Perfume"
+              class="product-image"
+            />
+            <h3 class="product-name">Orchid Noir</h3>
+            <p class="product-description">
+              A mysterious blend of dark orchids, rich spices, truffle, and a
+              hint of smoky incense.
+            </p>
+            <p class="product-price">$1,000</p>
+            <a href="shop.html" class="cta-button">Shop Now</a>
+          </div>
+
+          <div class="product-card" data-price="1250">
+            <img
+              src="./assets/Desert silk perf.jpeg"
+              alt="Desert Silk Perfume"
+              class="product-image"
+            />
+            <h3 class="product-name">Desert Si</h3>
+            <p class="product-description">
+              An exotic fusion of warm vanilla, smooth musk and a touch of
+              amber.
+            </p>
+            <p class="product-price">$1,250</p>
+            <a href="shop.html" class="cta-button">Shop Now</a>
+          </div>
+
+          <div class="product-card" data-price="650">
+            <img
+              src="./assets/Crismon safron.jpeg"
+              alt="Crismon Safron Perfume"
+              class="product-image"
+            />
+            <h3 class="product-name">Crismon Safron </h3>
+            <p class="product-description">
+              A luxurious blend of precious exotic saffron,spicy incense, and a
+              hint of sweet honey.
+            </p>
+            <p class="product-price">$650</p>
+            <a href="shop.html" class="cta-button">Shop Now</a>
+          </div>
+
+          <div class="product-card" data-price="900">
+            <img
+              src="./assets/Oud midnight perf.jpeg"
+              alt="Oud Midnight Perfume"
+              class="product-image"
+            />
+            <h3 class="product-name">Oud Midnight</h3>
+            <p class="product-description">
+              A deep, sensual blend of rare oud wood, dark amber, and a touch of
+              smoky incense.
+            </p>
+            <p class="product-price">$900</p>
+            <a href="shop.html" class="cta-button">Shop Now</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <script src="script.js"></script>
+  </body>
+</html>
